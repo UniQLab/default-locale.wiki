@@ -16,6 +16,7 @@ _This can be prevented by using the try-catch design._
 	} catch (e) {
 		// Error was thrown
 	}
+```
 
 ### With error
 ```javascript
