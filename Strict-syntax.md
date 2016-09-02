@@ -9,7 +9,7 @@ The peculiarity of this syntax is that if the requested locale exists, it is ret
 _This can be prevented by using the try-catch design._
 
 ### Examples
-### With _catch_
+### With _catch..._
 ```javascript
 	try {
 		const resource = DefaultLocale.getString('catName', 'de');
@@ -18,7 +18,7 @@ _This can be prevented by using the try-catch design._
 	}
 ```
 
-### With error
+### ...or without
 ```javascript
     const resource = DefaultLocale.getString('catName', 'de'); // if field is missing it is fails
 ```
